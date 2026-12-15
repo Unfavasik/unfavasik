@@ -6,7 +6,7 @@
 
 **Full Stack Developer · AI Developer · UI/UX Designer**
 
-Building useful AI experiences and polished digital products.
+I build useful web products, AI-assisted experiences, and clean interfaces.
 
 [Portfolio](https://dev-asik.vercel.app) · [GitHub](https://github.com/Unfavasik) · [LinkedIn](https://www.linkedin.com/in/asik-ikbal-6445a932b) · [Instagram](https://www.instagram.com/unfav_asik) · [Email](mailto:asik.devhub@gmail.com)
 
@@ -16,31 +16,32 @@ Building useful AI experiences and polished digital products.
 
 ## About
 
-I'm **Asik Ikbal**, also known as **Dev Asik**, based in **Murshidabad, West Bengal, India**. I enjoy taking ideas from interface to implementation, with a particular interest in AI-powered products and thoughtful user experiences.
+I'm **Asik Ikbal**, also known as **Dev Asik**, based in **Murshidabad, West Bengal, India**. My public work spans full-stack applications, AI-assisted tools, e-commerce, and design utilities. I enjoy taking a product from its interface through to its backend and deployment.
 
-- **Building now:** Asik AI, ProblemApp, AXEL, and my portfolio
-- **Learning:** AI APIs, agentic workflows, advanced LLM tooling, scalable system design, and generative web design
-- **Design interest:** Clean, precise interfaces inspired by Apple, Vercel, and Linear
-- **Beyond code:** Football content and a podcast for the OFC community
-- **Personal motto:** *Build. Learn. Ship.*
+**Core tools:** TypeScript, JavaScript, HTML, CSS, React, Vite, Supabase, Node.js, Express, and SQL. My public repositories also include work with Razorpay, Capacitor, Vue, Python, and Rust-based open-source projects.
 
-## Selected Projects
+## My projects
 
-| Project | A little about it |
-|---|---|
-| [**Dev Asik Portfolio**](https://dev-asik.vercel.app) | My portfolio and home for selected work and case studies |
-| **Asik AI** | A voice-first AI assistant with chat and a conversational avatar experience |
-| **QuitPath** | Recovery and accountability for Bengali-speaking users |
-| **Campus Confession Hub** | An anonymous confession platform for college communities |
+| Project | What it does | Stack / links |
+|---|---|---|
+| [**LinkOS**](https://github.com/Unfavasik/LinkOS) | Mobile-first business-page builder with Supabase authentication, database and storage, plus a serverless AI assistant endpoint. | React · Vite · TypeScript · Supabase |
+| [**Rofik Godi Centre**](https://github.com/Unfavasik/Rofik-Godi) | Storefront and admin catalog with product browsing, cart, coupons, customer profiles, order flows, and online payments. | React · Vite · TypeScript · Supabase · Razorpay · [Live site](https://rofik-godi.pages.dev/) |
+| [**Prismly — Color Library**](https://github.com/Unfavasik/Prismly) | Browser-based color toolkit for searching colors, using a picker, copying HEX/RGB/HSL values, saving favorites, and creating mixes and palettes. | HTML · CSS · JavaScript · Node.js · Express · [Live site](https://color-library.pages.dev/) |
+| [**Wishly**](https://github.com/Unfavasik/Wishly) | Storefront for animated birthday, anniversary, love, and special-occasion website templates, offered as source code or a live site. | HTML · JavaScript · Node.js · Express · [Live site](https://wishly-khaki-ten.vercel.app/) |
+| [**Srishti Interactive**](https://github.com/Unfavasik/Srishti-Interactive) | Restaurant website concept described as featuring a digital menu, table reservations, and food ordering. The repository currently contains an AI Studio showcase README, not the application source. | AI Studio concept |
+| [**42.zip research demo**](https://github.com/Unfavasik/42.zip) | Educational security demonstration about decompression bombs and defensive archive analysis. **Do not extract it on production systems or devices with important data.** | Security research / education |
 
-## Tools I Use
+## Public forks
 
-**Languages:** TypeScript, JavaScript, HTML, CSS  
-**Frontend:** React, Next.js, Vite, Tailwind CSS  
-**Platforms & tools:** Firebase, Vercel, Git, Figma, Node.js  
-**AI:** AI APIs, LLM tooling, agentic workflows
+These repositories are forks of upstream open-source projects, not original projects authored by me.
 
-## Find Me
+| Fork | Upstream project | Description |
+|---|---|---|
+| [**Frappe Education**](https://github.com/Unfavasik/education) | [frappe/education](https://github.com/frappe/education) | Education management system for schools, including student, teacher, admissions, fees, schedules, and student-portal features. |
+| [**Navigatr**](https://github.com/Unfavasik/freemap) | [capeku/navigatr](https://github.com/capeku/navigatr) | Maps SDK with routing, geocoding, MapLibre rendering, travel modes, and ride-tracking helpers. |
+| [**Hyperswitch**](https://github.com/Unfavasik/hyperswitch) | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | Open-source payments infrastructure with modular payment processing and intelligent routing. |
+
+## Find me
 
 - **Portfolio:** [dev-asik.vercel.app](https://dev-asik.vercel.app)
 - **GitHub:** [@Unfavasik](https://github.com/Unfavasik)
