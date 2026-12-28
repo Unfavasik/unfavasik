@@ -1,29 +1,29 @@
 <div align="center">
 
-<img src="./asik-hero.png" alt="Dev Asik profile banner" width="100%">
+<img src="./asik-hero.png" alt="Dev Asik developer banner" width="100%">
 
-# Namaste, I'm Asik Ikbal
+# Hey, I'm Asik Ikbal
 
-### Full Stack Developer · AI Developer · UI/UX Designer
+### Full-Stack Developer · AI Builder · UI/UX Designer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dev--asik.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
+I turn ideas into useful, modern and user-friendly digital products.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-asikhub.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Asik%20Ikbal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asik-ikbal-6445a932b)
 [![Instagram](https://img.shields.io/badge/Instagram-@unfav__asik-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/unfav_asik)
 [![Email](https://img.shields.io/badge/Email-asik.devhub%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asik.devhub@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=Unfavasik&style=flat-square&color=6366f1&label=profile+views)
 
 </div>
 
 ---
 
-## 👋 About Me
+## About me
 
-I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **Murshidabad, West Bengal, India**. I work at **Srishti labs** and enjoy building modern web products, AI-assisted experiences, e-commerce platforms, and clean user interfaces.
+I’m **Asik Ikbal**, also known as **Dev Asik**, a developer based in **Murshidabad, West Bengal, India**. I work at **Srishti labs**, where I explore the space between product design, full-stack engineering and AI-assisted workflows.
 
-- 🚀 Building with **React, TypeScript, Firebase, Supabase and Node.js**
-- 🤖 Interested in **AI-powered products, automation and developer tools**
-- 🎨 Focused on **responsive UI/UX and practical product design**
-- 🌱 Always learning, experimenting and contributing to open source
-- 📊 GitHub community: **30 followers · 6 following · 10 public repositories**
+My focus is simple: build digital experiences that are fast, useful, visually clear and easy to use.
 
 <div align="center">
 
@@ -31,24 +31,27 @@ I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **
 
 </div>
 
-## 🛠️ Languages & Tools I Use
+## What I build
+
+| Area | What it looks like |
+|---|---|
+| **Full-stack web apps** | Product interfaces, dashboards, admin panels and responsive business tools |
+| **AI-assisted products** | Practical AI features, automation flows and developer-focused experiments |
+| **E-commerce experiences** | Catalogs, carts, coupons, checkout flows and customer journeys |
+| **UI/UX systems** | Clean layouts, accessible interactions and mobile-first design |
+
+## Tools I use most
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,express,firebase,supabase,python,vue,git,github,figma,tailwind,vercel&perline=9)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,express,firebase,supabase,python,vue,git,github,figma,tailwind,vercel&perline=9)](https://skillicons.dev)
 
 </div>
 
-## ⚙️ Tech Stack
-
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -58,35 +61,53 @@ I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **
 
 </div>
 
-## 🚀 Featured Projects
+## Selected work
 
-| Project | Description | Stack |
-|---|---|---|
-| [**LinkOS**](https://github.com/Unfavasik/LinkOS) | Mobile-first business page builder with authentication, database, storage and an AI assistant endpoint. | React · Vite · TypeScript · Supabase |
-| [**Rofik Godi Centre**](https://github.com/Unfavasik/Rofik-Godi) | Storefront and admin catalog with cart, coupons, customer profiles, orders and payments. | React · TypeScript · Supabase · Razorpay |
-| [**Prismly**](https://github.com/Unfavasik/Prismly) | Offline-friendly color library with picker, HEX/RGB/HSL tools, favorites, mixes and palettes. | HTML · CSS · JavaScript |
-| [**Wishly**](https://github.com/Unfavasik/Wishly) | Special-occasion website templates for birthdays, anniversaries and memorable moments. | HTML · JavaScript · Node.js |
-| [**Srishti Interactive**](https://github.com/Unfavasik/Srishti-Interactive) | Restaurant website concept with digital menu, reservations and food-ordering experience. | Web · UI/UX |
-| [**FreeMap**](https://github.com/Unfavasik/freemap) | Open-source map project exploring maps, routing and location-based experiences. | Vue · Open Source |
+### [LinkOS](https://github.com/Unfavasik/LinkOS)
+A mobile-first business page builder with Supabase auth, data, storage and an AI assistant endpoint.
 
-## 📈 GitHub Analytics
+`React` `Vite` `TypeScript` `Supabase` `AI`
+
+### [Rofik Godi Centre](https://github.com/Unfavasik/Rofik-Godi)
+A modern storefront and admin platform with products, cart, coupons, profiles, orders and Razorpay payments.
+
+`React` `TypeScript` `Supabase` `Razorpay` `Cloudflare Pages`
+
+### [Prismly](https://github.com/Unfavasik/Prismly)
+An offline-friendly color toolkit for exploring HTML colors, copying HEX/RGB/HSL values, building palettes and mixing colors.
+
+`HTML` `CSS` `JavaScript` `Color Tools`
+
+### [Wishly](https://github.com/Unfavasik/Wishly)
+A special-occasion template storefront for birthdays, anniversaries, love stories and memorable moments.
+
+`HTML` `JavaScript` `Express` `Vercel`
+
+### [Srishti Interactive](https://github.com/Unfavasik/Srishti-Interactive)
+A responsive restaurant website concept focused on digital menus, reservations and online ordering experiences.
+
+`Web Design` `Responsive UI` `Restaurant UX`
+
+[View all repositories →](https://github.com/Unfavasik?tab=repositories)
+
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Unfavasik&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="Asik's GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unfavasik&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Asik's top languages">
+<img src="https://github-readme-stats.vercel.app/api?username=Unfavasik&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" height="165" alt="Asik's GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unfavasik&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="165" alt="Asik's most used languages">
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=Unfavasik&theme=tokyonight&hide_border=true" alt="Asik's GitHub streak">
+<img src="https://streak-stats.demolab.com?user=Unfavasik&theme=tokyonight&hide_border=true" alt="Asik's contribution streak">
 
 </div>
 
-## 🐍 Contribution Graph
+## Contribution graph
 
 <div align="center">
 
-![GitHub contribution snake](https://raw.githubusercontent.com/Unfavasik/Unfavasik/output/github-contribution-grid-snake.svg)
+![GitHub contribution snake](https://raw.githubusercontent.com/Unfavasik/unfavasik/output/github-contribution-grid-snake.svg)
 
 </div>
 
@@ -96,14 +117,14 @@ I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **
 
 </div>
 
-## 🤝 Let’s Connect
+## Let’s connect
 
-I’m open to interesting ideas, collaborations, freelance work and conversations about web development, AI and product design.
+Have an idea, product challenge or interesting collaboration? I’d be happy to talk about web development, AI, design and open source.
 
 <div align="center">
 
-[![Visit Portfolio](https://img.shields.io/badge/Visit%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asik-ikbal-6445a932b)
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20work-asikhub.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asik-ikbal-6445a932b)
 
 <br><br>
 
