@@ -6,7 +6,7 @@
 
 ### Full Stack Developer · AI Developer · UI/UX Designer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dev--asik.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://dev-asik.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev--asik.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Asik%20Ikbal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asik-ikbal-6445a932b)
 [![Instagram](https://img.shields.io/badge/Instagram-@unfav__asik-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/unfav_asik)
 [![Email](https://img.shields.io/badge/Email-asik.devhub%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asik.devhub@gmail.com)
@@ -102,7 +102,7 @@ I’m open to interesting ideas, collaborations, freelance work and conversation
 
 <div align="center">
 
-[![Visit Portfolio](https://img.shields.io/badge/Visit%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://dev-asik.vercel.app)
+[![Visit Portfolio](https://img.shields.io/badge/Visit%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://asikhub.vercel.app)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asik-ikbal-6445a932b)
 
 <br><br>
