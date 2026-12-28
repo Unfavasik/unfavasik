@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./unfavasik-profile-banner.png" alt="Dev Asik profile banner" width="100%">
+<img src="./asik-hero.png" alt="Dev Asik profile banner" width="100%">
 
 # Namaste, I'm Asik Ikbal
 
@@ -24,6 +24,12 @@ I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **
 - 🎨 Focused on **responsive UI/UX and practical product design**
 - 🌱 Always learning, experimenting and contributing to open source
 - 📊 GitHub community: **30 followers · 6 following · 10 public repositories**
+
+<div align="center">
+
+<img src="./asik-coding-illustration.png" alt="Asik coding at his desk" width="58%">
+
+</div>
 
 ## 🛠️ Languages & Tools I Use
 
@@ -81,6 +87,12 @@ I’m **Asik Ikbal**, also known as **Dev Asik**, a full-stack developer from **
 <div align="center">
 
 ![GitHub contribution snake](https://raw.githubusercontent.com/Unfavasik/Unfavasik/output/github-contribution-grid-snake.svg)
+
+</div>
+
+<div align="center">
+
+<img src="./asik-landscape-footer.png" alt="Japanese garden landscape" width="100%">
 
 </div>
 
